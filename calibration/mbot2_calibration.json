@@ -1,0 +1,22 @@
+{
+  "measured": "2026-11-29, camera on the robot over the printed ArUco sheet (calibration/sheet_pose.py)",
+  "drive": {
+    "forward": "mbot2.drive_speed(+rpm, -rpm)  (motors are mirrored)",
+    "spin_clockwise_seen_from_above": "mbot2.drive_speed(+rpm, +rpm)",
+    "mm_per_encoder_degree": 0.5416,
+    "mm_per_encoder_degree_sd": 0.0064,
+    "wheel_diameter_mm": 62.1,
+    "track_width_mm": 111.0,
+    "straight_drift_deg_per_100mm_forward": -0.7,
+    "mm_per_second_at_20rpm": 66.9,
+    "repeatability": "2.3 mm and 0.19 deg after 3 forward/back pairs of 67 mm"
+  },
+  "camera": {
+    "behind_axle_centre_mm": 190.7,
+    "tilt_from_vertical_deg": 9.6,
+    "height_mm_nominal_lens": 456,
+    "height_measured_by_hand_mm": 419,
+    "note": "height disagrees by 8% with nominal OV5647 focal length 2544 px; needs a proper intrinsic calibration. In-plane distances are measured against marker size and are little affected."
+  },
+  "runs": "camera_tests/calib/ (step01-03, fwd1-3, back1-3: before/after photos and encoder JSON)"
+}

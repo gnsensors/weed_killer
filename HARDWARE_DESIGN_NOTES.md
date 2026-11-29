@@ -1,6 +1,10 @@
 # Weed Killer Robot: Hardware Design Notes
 
 Summary of the hardware design work so far (Nov 2026). Design files are in `scara/` (current design) and `poker_arm/` (earlier SO-101 idea, set aside).
+Session records: `docs/2026-11-29_vision_guided_mbot2.md` (vision-guided positioning on an mBot2 test robot).
+
+## Key direction: let the camera close the loop (2026-11-29)
+Tested on an mBot2 with the Pi and camera on board: the camera measures where the tool really is and the controller corrects, reaching about 1 mm in 3-5 s. So the arm doesn't need precise mechanics. Link lengths, backlash, servo slop and wobble get calibrated out or corrected on the next look. What must stay fixed is the camera-to-tool relationship. This allows a simpler, cheaper arm. In the field there are no markers, so the next big step is matching a reference image to new images by the ground's texture (visual odometry) to measure moves and locate targets. Code: `weedbot/` (see `weedbot/README.md`).
 
 ## Goal
 A robot that photographs a garden bed, finds young weeds with the camera software in this repo, and kills them by stabbing the base of each seedling. It runs every day, so any weed missed today gets another try tomorrow. Prototype on a 300 x 200 mm tray of soil first; mount on a rover by spring.
@@ -19,6 +23,10 @@ A robot that photographs a garden bed, finds young weeds with the camera softwar
 | XY gantry in a shrouded box | **Deferred**, would make sense with a laser | Cheap diode laser engraver kits are a ready-made XY gantry |
 | Controller | **Arduino UNO Q** (Debian Linux + STM32), Wi-Fi to a remote server later | |
 | Fabrication | Laser-cut flat parts (6 mm plywood/acrylic), 3D print the shaped parts (Bambu H2S/P2S) | Plywood links are stiff and flat; printing suits servo pockets |
+| Control approach | **Camera-in-the-loop (visual servoing)**; streaming mode: vision 19 estimates/s, wheel/joint speeds about 10/s | Corrects mechanical error; 1 mm accuracy shown on the mBot2 |
+| Test robot | Makeblock mBot2 with Pi 4 + camera on board, pencil as the tool | Cheap way to develop the vision loop before the arm exists |
+| Robot link | USB serial (Makeblock script packets), not Wi-Fi | Steady 50 ms vs jittery 70+ ms; Pi rides on the robot |
+| Field localisation | Reference-image matching on ground texture (planned) | No markers outdoors |
 
 ## Current geometry (`scara/generate.py`, all parameters at the top)
 - Link 1 = 160 mm, link 2 = 160 mm, shoulder 70 mm outside the tray's near edge (centred). Reaches 100% of a 300 x 200 mm tray with the elbow at least 25 deg from folded.
@@ -56,6 +64,8 @@ A robot that photographs a garden bed, finds young weeds with the camera softwar
 - **Next: hand drop test** (tube + weight + nail on seedlings) to pick the weight and gap, then design the head.
 
 ## Open questions / next steps
+(See also the open items in `docs/2026-11-29_vision_guided_mbot2.md`: marker-free matching, frame recording, wheel coasting, lens calibration.)
+
 1. Measure the ring; update `generate.py`; cut the plates.
 2. Print the holder and post; test-fit on a servo.
 3. Software: servo IDs and control from the UNO Q, ArUco camera calibration (pixels → tray mm), arm inverse kinematics (already in `generate.py: ik`).

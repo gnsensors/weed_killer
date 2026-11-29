@@ -57,3 +57,11 @@ SO-ARM100/
 
 # Personal documents that land in design folders
 scara/*.pdf
+
+# Callboard decision board data
+.callboard/
+
+# Simulator output frames (regenerate with servo_loop/visual_servo_sim.py)
+servo_loop/frames/
+# Original phone photos (a smaller copy lives in camera_tests/)
+PXL_*.jpg

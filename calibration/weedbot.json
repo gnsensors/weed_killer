@@ -1,0 +1,21 @@
+{
+  "mm_per_wheel_deg": 0.5416,
+  "track_mm": 111.0,
+  "focal_px": 2544.0,
+  "image_size": [
+    2592,
+    1944
+  ],
+  "camera_to_axle_mm": 190.7,
+  "camera_yaw_offset_deg": -97.26,
+  "tool_px": [
+    861.0,
+    1446.0
+  ],
+  "tool_height_mm": 6.35,
+  "notes": {
+    "measured": "2026-11-29: drive by camera over the ArUco sheet; tool by hand",
+    "tool": "pencil tip, about 1/4 in above the floor (adjusted 2026-11-29); seen at pixel (861, 1446)",
+    "camera_height": "456 mm with nominal focal length vs 419 mm by hand; lens calibration pending"
+  }
+}

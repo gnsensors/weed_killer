@@ -1,0 +1,98 @@
+weedbot web on http://127.0.0.1:8090 (use an SSH tunnel to reach it)
+robot connected, battery 100%
+reference photo: markers [0, 1, 2, 3, 4, 5]
+target: page (120.0, 243.6) mm
+look  1: tool at (88.9, -244.3) mm, error 31.05 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +5/-24 deg, did +8/-24 deg in 1.20 s -> forward -4.3 mm, turn -8.95 deg
+look  2: tool at (106.2, -243.1) mm, error 13.82 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +6/-12 deg, did +4/-12 deg in 1.85 s -> forward -2.2 mm, turn -4.47 deg
+look  3: tool at (121.5, -247.1) mm, error 3.78 mm, markers [1, 2, 3, 4, 5]
+         wheels asked +14/+6 deg, did +15/+9 deg in 1.30 s -> forward +6.5 mm, turn -1.68 deg
+look  4: tool at (120.4, -252.7) mm, error 9.09 mm, markers [1, 2, 3, 4, 5]
+         wheels asked -20/-10 deg, did -19/-11 deg in 1.95 s -> forward -8.1 mm, turn +2.24 deg
+look  5: tool at (118.7, -243.1) mm, error 1.39 mm, markers [1, 2, 3, 4, 5]
+arrived: final error 1.4 mm after 5 looks
+target: page (119.1, 211.7) mm
+look  1: tool at (118.6, -243.1) mm, error 31.35 mm, markers [1, 2, 3, 4, 5]
+         wheels asked -52/-37 deg, did -52/-36 deg in 2.36 s -> forward -23.8 mm, turn +4.47 deg
+look  2: tool at (123.7, -219.1) mm, error 8.72 mm, markers [0, 1, 2, 3, 4]
+         wheels asked -12/-3 deg, did -14/-4 deg in 1.20 s -> forward -4.9 mm, turn +2.80 deg
+look  3: tool at (120.3, -213.9) mm, error 2.48 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked -5/-1 deg, did -7/+0 deg in 1.20 s -> forward -1.9 mm, turn +1.96 deg
+look  4: tool at (116.5, -210.8) mm, error 2.72 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +1/-1 deg, did +0/+0 deg in 0.65 s -> forward +0.0 mm, turn +0.00 deg
+look  5: tool at (116.5, -210.7) mm, error 2.76 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +2/-1 deg, did +1/+0 deg in 0.75 s -> forward +0.3 mm, turn -0.28 deg
+look  6: tool at (116.6, -210.8) mm, error 2.65 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +2/-1 deg, did +3/+0 deg in 1.05 s -> forward +0.8 mm, turn -0.84 deg
+look  7: tool at (117.5, -211.8) mm, error 1.57 mm, markers [0, 1, 2, 3, 4, 5]
+arrived: final error 1.6 mm after 7 looks
+stop requested
+stop requested
+target: page (135.5, 289.7) mm
+look  1: tool at (117.6, -211.6) mm, error 80.09 mm, markers [0, 1, 2, 3, 4, 5]
+         wheels asked +88/+60 deg, did +91/+61 deg in 1.85 s -> forward +41.2 mm, turn -8.39 deg
+look  2: tool at (119.1, -255.8) mm, error 37.67 mm, markers [1, 2, 3, 4, 5]
+         wheels asked +56/+28 deg, did +55/+29 deg in 2.41 s -> forward +22.7 mm, turn -7.27 deg
+look  3: tool at (124.9, -285.3) mm, error 11.51 mm, markers [1, 3, 4, 5]
+         wheels asked +8/-4 deg, did +9/-4 deg in 1.41 s -> forward +1.4 mm, turn -3.63 deg
+look  4: tool at (129.7, -289.4) mm, error 5.77 mm, markers [1, 3, 4, 5]
+         wheels asked +1/-3 deg, did +0/-3 deg in 1.05 s -> forward -0.8 mm, turn -0.84 deg
+look  5: tool at (130.9, -289.7) mm, error 4.63 mm, markers [1, 3, 4, 5]
+         wheels asked +10/+23 deg, did +8/+24 deg in 1.80 s -> forward +8.7 mm, turn +4.47 deg
+look  6: tool at (119.4, -292.4) mm, error 16.36 mm, markers [1, 3, 4, 5]
+         wheels asked -7/-24 deg, did -8/-24 deg in 1.30 s -> forward -8.7 mm, turn -4.47 deg
+look  7: tool at (131.2, -289.8) mm, error 4.34 mm, markers [3, 4, 5]
+         wheels asked -0/-5 deg, did +0/-6 deg in 1.70 s -> forward -1.6 mm, turn -1.68 deg
+look  8: tool at (135.9, -291.0) mm, error 1.32 mm, markers [3, 5]
+arrived: final error 1.3 mm after 8 looks
+stop requested
+target: page (122.2, 30.6) mm
+look  1: tool at (136.1, -291.0) mm, error 260.76 mm, markers [3, 5]
+         wheels asked -88/-60 deg, did -91/-61 deg in 1.85 s -> forward -41.2 mm, turn +8.39 deg
+look  2: tool at (150.0, -251.4) mm, error 222.61 mm, markers [1, 3, 4, 5]
+         wheels asked -88/-60 deg, did -86/-61 deg in 2.61 s -> forward -39.8 mm, turn +6.99 deg
+look  3: tool at (158.0, -209.8) mm, error 182.78 mm, markers [1, 3, 4]
+         wheels asked -88/-60 deg, did -87/-59 deg in 3.01 s -> forward -39.5 mm, turn +7.83 deg
+look  4: tool at (160.5, -168.5) mm, error 143.17 mm, markers [1, 2, 3]
+         wheels asked -88/-60 deg, did -92/-60 deg in 1.80 s -> forward -41.2 mm, turn +8.95 deg
+look  5: tool at (157.0, -126.2) mm, error 101.77 mm, markers [0, 1, 2]
+         wheels asked -88/-60 deg, did -88/-60 deg in 2.66 s -> forward -40.1 mm, turn +7.83 deg
+look  6: tool at (144.3, -85.6) mm, error 59.30 mm, markers [0, 1, 2]
+         wheels asked -88/-59 deg, did -89/-58 deg in 2.66 s -> forward -39.8 mm, turn +8.67 deg
+look  7: tool at (128.2, -47.1) mm, error 17.61 mm, markers [0]
+         wheels asked -32/-22 deg, did -33/-22 deg in 2.36 s -> forward -14.9 mm, turn +3.08 deg
+look  8: tool at (120.3, -34.0) mm, error 3.89 mm, markers [0]
+         wheels asked -13/-15 deg, did -12/-14 deg in 1.65 s -> forward -7.0 mm, turn -0.56 deg
+look  9: tool at (118.6, -25.8) mm, error 5.91 mm, markers [0, 1]
+         wheels asked +5/+2 deg, did +6/+1 deg in 1.76 s -> forward +1.9 mm, turn -1.40 deg
+look 10: tool at (120.6, -28.9) mm, error 2.24 mm, markers [0, 1]
+         wheels asked +2/-0 deg, did +6/+0 deg in 1.25 s -> forward +1.6 mm, turn -1.68 deg
+look 11: tool at (125.1, -29.5) mm, error 3.16 mm, markers [0]
+         wheels asked -4/-1 deg, did -4/+0 deg in 1.10 s -> forward -1.1 mm, turn +1.12 deg
+look 12: tool at (124.3, -29.2) mm, error 2.60 mm, markers [0]
+         wheels asked -38/-9 deg, did -37/-10 deg in 2.51 s -> forward -12.7 mm, turn +7.55 deg
+stopped: final error 2.6 mm after 12 looks
+target: page (28.9, 163.9) mm
+look  1: tool at (105.9, -19.2) mm, error 163.88 mm, markers [0]
+         wheels asked +60/+88 deg, did +60/+87 deg in 3.11 s -> forward +39.8 mm, turn +7.55 deg
+look  2: tool at (97.3, -67.2) mm, error 118.44 mm, markers [0, 1]
+         wheels asked +60/+88 deg, did +59/+86 deg in 2.91 s -> forward +39.3 mm, turn +7.55 deg
+look  3: tool at (91.9, -117.9) mm, error 77.97 mm, markers [0, 1, 2]
+         wheels asked +14/+43 deg, did +13/+44 deg in 1.65 s -> forward +15.4 mm, turn +8.67 deg
+look  4: tool at (84.6, -143.8) mm, error 59.25 mm, markers [0, 3, 4]
+         wheels asked -14/+15 deg, did -12/+14 deg in 1.90 s -> forward +0.5 mm, turn +7.27 deg
+look  5: tool at (71.1, -159.5) mm, error 42.42 mm, markers [0, 1]
+         wheels asked -15/+13 deg, did -15/+13 deg in 2.61 s -> forward -0.5 mm, turn +7.83 deg
+look  6: tool at (60.3, -173.7) mm, error 32.89 mm, markers [0, 1, 2]
+         wheels asked -4/+8 deg, did -5/+8 deg in 1.05 s -> forward +0.8 mm, turn +3.63 deg
+look  7: tool at (55.9, -181.9) mm, error 32.49 mm, markers [0, 1, 2]
+         wheels asked -9/-3 deg, did -8/-4 deg in 1.50 s -> forward -3.2 mm, turn +1.12 deg
+look  8: tool at (51.9, -182.0) mm, error 29.27 mm, markers [0, 1, 2]
+         wheels asked -74/-73 deg, did -73/-72 deg in 2.76 s -> forward -39.3 mm, turn +0.28 deg
+look  9: tool at (18.3, -158.0) mm, error 12.13 mm, markers [0, 2]
+         wheels asked +17/+15 deg, did +17/+16 deg in 1.85 s -> forward +8.9 mm, turn -0.28 deg
+look 10: tool at (26.2, -163.4) mm, error 2.76 mm, markers [0, 2]
+         wheels asked +3/+2 deg, did +2/+4 deg in 0.95 s -> forward +1.6 mm, turn +0.56 deg
+look 11: tool at (27.4, -164.9) mm, error 1.82 mm, markers [0, 2]
+arrived: final error 1.8 mm after 11 looks

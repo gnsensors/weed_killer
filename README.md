@@ -455,3 +455,10 @@ python3 video_tuner_v2.py videos/test.mp4
 # Process video
 python3 video_weed_detector.py videos/test.mp4 --interactive
 ```
+
+## Hardware and robot work
+
+* `HARDWARE_DESIGN_NOTES.md` - design decisions, arm design, BOM, roadmap.
+* `docs/2026-11-29_vision_guided_mbot2.md` - vision-guided positioning on an mBot2 test robot (results, firmware quirks, calibration).
+* `weedbot/` - the driver package (robot, vision, kinematics, step and streaming servo, click-to-go page); see `weedbot/README.md`.
+* `scara/` - SCARA arm CAD generator and fabrication files; `calibration/` - marker sheet and measured numbers.
